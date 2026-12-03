@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Plataforma de la Colla - colla.lab</title>
+</head>
+<body>
+    <h1>Plataforma de la Colla (colla.lab)</h1>
+    
+    <h2>Ràdio en Directe</h2>
+    <audio controls autoplay>
+        <source src="http://localhost:8000/directe" type="audio/mpeg">
+        El teu navegador no suporta l'àudio en directe.
+    </audio>
+
+    <h2>Enllaços de Podcasts i Vídeos</h2>
+    <ul>
+        <li><a href="/podcast.xml">Podcast RSS (Àudio)</a></li>
+        <li><a href="/videos.xml">Vídeos RSS (Vídeo)</a></li>
+    </ul>
+
+    <h2>Vídeo de la Colla</h2>
+    <video width="640" height="360" controls>
+        <source src="/video1.mp4" type="video/mp4">
+        El teu navegador no suporta el vídeo.
+    </video>
+</body>
+</html>
