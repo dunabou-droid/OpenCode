@@ -1,11 +1,13 @@
 {
-  "default_server_config": {
-    "m.homeserver": {
-      "base_url": "http://localhost:8008",
-      "server_name": "colla.lab"
+    "default_server_config": {
+        "m.homeserver": {
+            "base_url": "http://localhost:8008",
+            "server_name": "colla.lab"
+        }
+    },
+    "brand": "Element",
+    "show_labs_settings": true,
+    "setting_defaults": {
+        "UIFeature.registration": false
     }
-  },
-  "disable_custom_urls": true,
-  "disable_guests": true,
-  "brand": "Element - colla.lab"
 }
