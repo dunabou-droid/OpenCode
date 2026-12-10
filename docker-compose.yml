@@ -80,6 +80,19 @@ services:
     volumes:
       - ./web/html:/usr/share/nginx/html
 
+  init:
+    image: python:3.12-alpine
+    container_name: init
+    networks:
+      colla-net:
+        ipv4_address: 172.30.0.15
+    depends_on:
+      xat:
+        condition: service_healthy
+    command: ["python3", "/app/init_rooms.py"]
+    volumes:
+      - ./synapse/init_rooms.py:/app/init_rooms.py:ro
+
 networks:
   colla-net:
     driver: bridge
