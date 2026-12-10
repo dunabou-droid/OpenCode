@@ -9,6 +9,9 @@ services:
     networks:
       colla-net:
         ipv4_address: 172.30.0.10
+    environment:
+      - SYNAPSE_SERVER_NAME=colla.lab
+      - SYNAPSE_REPORT_STATS=no
     volumes:
       - synapse-data:/data
 
@@ -20,6 +23,8 @@ services:
     networks:
       colla-net:
         ipv4_address: 172.30.0.11
+    volumes:
+      - ./element/config.json:/app/config.json:ro
 
   terminal:
     image: matrixcommander/matrix-commander:8.0.6
