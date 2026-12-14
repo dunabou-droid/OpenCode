@@ -154,3 +154,6 @@ trusted_key_servers:
 
 password_config:
    enabled: true
+
+admin_users:
+  - "@marta:colla.lab"
